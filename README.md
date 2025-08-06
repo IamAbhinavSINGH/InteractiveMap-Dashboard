@@ -38,7 +38,7 @@ width="300">
 
 1. Clone the repository:
 ``` bash
-git clone 
+git clone https://github.com/IamAbhinavSINGH/InteractiveMap-Dashboard
 ```
 
 2. Install dependencies:
